@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://www.petletras.felcs.ufrn.br',
   vite: {
     plugins: [tailwindcss()]
   }
